@@ -148,6 +148,20 @@ rss:
     - id: "yahoo-finance"
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
+          - id: "ifanr"
+      name: "爱范儿"
+      url: "https://www.ifanr.com/feed"
+      max_age_days: 1
+
+    - id: "theverge"
+      name: "The Verge"
+      url: "https://www.theverge.com/rss/index.xml"
+      max_age_days: 1
+
+    - id: "ars"
+      name: "Ars Technica"
+      url: "https://feeds.arstechnica.com/arstechnica/index"
+      max_age_days: 1
 
     # 自定义源示例
     # - id: "custom-feed"
