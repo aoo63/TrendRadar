@@ -85,6 +85,28 @@ platforms:
       name: "财联社热门"
       expected_domain: "cls.cn"
 
+          # —— 科技类热榜 ——
+    - id: "ithome"
+      name: "IT之家"
+      expected_domain: "ithome.com"
+    - id: "36kr-quick"
+      name: "36氪快讯"
+      expected_domain: "36kr.com"
+    - id: "github-trending-today"
+      name: "GitHub 趋势"
+      expected_domain: "github.com"
+    - id: "solidot"
+      name: "Solidot"
+      expected_domain: "solidot.org"
+    - id: "sspai"
+      name: "少数派"
+      expected_domain: "sspai.com"
+    - id: "juejin"
+      name: "掘金"
+      expected_domain: "juejin.cn"
+    - id: "hackernews"
+      name: "Hacker News"
+
 
 
 
