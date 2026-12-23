@@ -148,7 +148,8 @@ rss:
     - id: "yahoo-finance"
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
-          - id: "ifanr"
+    
+    - id: "ifanr"
       name: "爱范儿"
       url: "https://www.ifanr.com/feed"
       max_age_days: 1
